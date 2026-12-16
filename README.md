@@ -1,63 +1,152 @@
-A responsive, client-side frontend development quiz web application built with vanilla HTML, CSS, and JavaScript. Test your skills across HTML, CSS, JavaScript, and React with timed questions, instant progress tracking, and a detailed results breakdown.
+# 🎯 Quiz Master – Frontend Development Quiz Application
 
-✨ Features
-4 Frontend Categories: HTML, CSS, JavaScript, and React
-3 Difficulty Levels: Easy, Medium, and Hard with scaled per-question timers
-120 Built-in Questions: 10 shuffled multiple-choice questions per category and difficulty level
-Per-Question Countdown Timer: Automatically advances to the next question (or submits on the final question) when time runs out
-Interactive Navigation: Move freely with Previous / Next buttons or jump directly using clickable question navigation dots
-State Persistence: Saves quiz configuration, in-progress answers, and results in localStorage
-Detailed Results Dashboard:
-Animated SVG circular score ring and percentage score
-Performance feedback (Excellent!, Good Job!, Fair, or Needs Improvement)
-Stats for correct answers, wrong answers, total questions, and time taken
-Question-by-question breakdown (Correct, Wrong, or Not Answered)
-One-click retry with the same category and difficulty
-Responsive UI: Works across desktop, tablet (768px), and mobile (480px) viewports
-📚 Categories & Difficulty Levels
-Difficulty	Time per Question	Questions per Quiz	Scoring
-Easy	45 seconds	10	10 points per correct answer
-Medium	30 seconds	10	10 points per correct answer
-Hard	20 seconds	10	10 points per correct answer
+A responsive, client-side frontend development quiz web application built using **Vanilla HTML, CSS, and JavaScript**. Test and improve your frontend development skills across **HTML, CSS, JavaScript, and React** with timed questions, interactive navigation, real-time progress tracking, and a detailed results dashboard.
 
-Available Topics:
+## ✨ Features
 
-HTML — HTML5, semantic elements, forms, and accessibility
-CSS — Box Model, Flexbox, Grid, animations, and responsive design
-JavaScript — Fundamentals, ES6+, DOM manipulation, closures, and async programming
-React — Components, props, state, hooks, context, and performance patterns
-🗂️ Project Structure
-text
+- **4 Frontend Categories:** HTML, CSS, JavaScript, and React.
+- **3 Difficulty Levels:** Easy, Medium, and Hard, with different time limits.
+- **120 Built-in Questions:** 10 shuffled multiple-choice questions for each category and difficulty level.
+- **Countdown Timer:** Automatically moves to the next question when time runs out or submits the quiz after the final question.
+- **Interactive Navigation:** Navigate using Previous and Next buttons or clickable question navigation dots.
+- **State Persistence:** Stores quiz configuration, answers, and results using `localStorage`.
+- **Detailed Results Dashboard:**
+  - Animated SVG circular score indicator.
+  - Percentage score and performance feedback.
+  - Correct, incorrect, unanswered, and total question statistics.
+  - Total time taken.
+  - Question-by-question answer breakdown.
+  - One-click retry with the same category and difficulty.
+- **Fully Responsive Design:** Optimized for desktop, tablet, and mobile devices.
+
+## 📚 Categories & Difficulty Levels
+
+### Available Topics
+
+| Category | Topics Covered |
+|---|---|
+| HTML | HTML5, Semantic Elements, Forms, Accessibility |
+| CSS | Box Model, Flexbox, Grid, Animations, Responsive Design |
+| JavaScript | Fundamentals, ES6+, DOM Manipulation, Closures, Async Programming |
+| React | Components, Props, State, Hooks, Context, Performance |
+
+### Difficulty Configuration
+
+| Difficulty | Time per Question | Questions per Quiz | Marks per Correct Answer |
+|---|---:|---:|---:|
+| Easy | 45 Seconds | 10 | 10 Points |
+| Medium | 30 Seconds | 10 | 10 Points |
+| Hard | 20 Seconds | 10 | 10 Points |
+
+**Total Question Bank:** 120 Questions (4 Categories × 3 Difficulty Levels × 10 Questions).
+
+## 🗂️ Project Structure
+
+```text
 Quiz Master/
-├── index.html          # Landing page with hero section, features, and category cards
-├── categories.html     # Category & difficulty selector with live quiz preview
-├── instructions.html   # Quiz rules, timer details, scoring system, and tips
-├── quiz.html           # Active quiz interface with timer, options, and navigation dots
-├── results.html        # Score summary, SVG gauge, stats, and question breakdown
-├── script.js           # Question bank (quizData), QuizState class, localStorage, UI logic
-└── style.css           # Global, page-specific, and responsive styles
-🚀 Getting Started
+│
+├── index.html          # Landing page with hero section and category cards
+├── categories.html     # Category and difficulty selector
+├── instructions.html   # Quiz rules, timer details, and scoring system
+├── quiz.html           # Active quiz interface
+├── results.html        # Results dashboard and answer breakdown
+├── script.js           # Question bank, QuizState class, and quiz logic
+└── style.css           # Global styles and responsive design
+```
 
-No dependencies, build tools, or backend setup required.
+## 🚀 Getting Started
 
-Clone the repository
+Follow these steps to run the project locally.
 
-bash
+### 1. Clone the Repository
+
+```bash
 git clone https://github.com/siprakundu2004-alt/quiz_master.git
+```
+
+### 2. Navigate to the Project Directory
+
+```bash
 cd quiz_master
+```
 
-Run locally
+### 3. Run the Application
 
-Open index.html directly in your browser, or
-Serve with a local static server (for example, Python or VS Code Live Server):
-bash
+You can open `index.html` directly in your browser or use a local development server.
+
+**Option 1: Using VS Code Live Server**
+
+- Open the project folder in VS Code.
+- Install the Live Server extension if needed.
+- Right-click `index.html`.
+- Select **Open with Live Server**.
+
+**Option 2: Using Python HTTP Server**
+
+```bash
 python -m http.server 8000
-Then open http://localhost:8000 in your browser.
+```
 
-Note: Internet access is required for Font Awesome 6.4.0 icons (loaded via cdnjs) and the hero illustration on index.html. All quiz logic and question data run locally in the browser.
+Open the following URL in your browser:
 
-🛠️ Tech Stack
-HTML5 — Semantic multi-page structure
-CSS3 — Flexbox, CSS Grid, SVG progress circle, and responsive media queries
-JavaScript (ES6+) — QuizState class, URLSearchParams, DOM manipulation, and localStorage
-Font Awesome 6.4.0 — Icons via CDN
+```text
+http://localhost:8000
+```
+
+> **Note:** Internet access is required for Font Awesome 6.4.0 icons loaded through cdnjs and the hero illustration on the landing page. The quiz logic and question data run entirely in the browser.
+
+## 🛠️ Tech Stack
+
+| Technology | Purpose |
+|---|---|
+| HTML5 | Semantic multi-page structure |
+| CSS3 | Responsive layouts, Flexbox, Grid, animations, and SVG styling |
+| JavaScript (ES6+) | Quiz logic, DOM manipulation, timers, and state management |
+| localStorage | Persistent quiz configuration, answers, and results |
+| URLSearchParams | Managing quiz configuration through URL parameters |
+| Font Awesome 6.4.0 | Icons through CDN |
+
+## 📱 Responsive Design
+
+The application is designed to provide a smooth experience across different screen sizes:
+
+- **Desktop:** Full-featured quiz interface.
+- **Tablet:** Optimized layout for 768px viewports.
+- **Mobile:** Mobile-friendly interface for 480px viewports.
+
+## 🎯 Scoring System
+
+- Each quiz contains 10 multiple-choice questions.
+- Each correct answer awards 10 points.
+- Maximum score: **100 points**.
+- Unanswered questions receive zero points.
+- Performance feedback is displayed based on the final score:
+  - Excellent!
+  - Good Job!
+  - Fair
+  - Needs Improvement
+
+## 💡 Key Highlights
+
+- No backend or database required.
+- No external JavaScript frameworks or dependencies.
+- Pure frontend implementation using Vanilla JavaScript.
+- Object-oriented quiz state management using the `QuizState` class.
+- Persistent quiz sessions using browser `localStorage`.
+- Dynamic question shuffling and countdown management.
+
+## 👩‍💻 Author
+
+**Sipra Kundu**
+
+BCA Graduate | MCA Student | Aspiring Software Developer
+
+## 📄 License
+
+This project is created for educational and learning purposes.
+
+---
+
+⭐ **If you find this project useful, consider giving it a star on GitHub!**
+
+**Happy Learning & Happy Coding!** 🚀
