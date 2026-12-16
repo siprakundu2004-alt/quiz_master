@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Master - Your Results</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1><i class="fas fa-brain"></i> Quiz Master</h1>
+            <p class="subtitle">Test your frontend knowledge</p>
+        </header>
+        
+        <main class="results-main">
+            <div class="results-header">
+                <h2>Quiz Results</h2>
+                <p id="results-subtitle">HTML Quiz - Medium Difficulty</p>
+            </div>
+            
+            <div class="results-content">
+                <div class="score-card">
+                    <div class="score-circle">
+                        <svg width="200" height="200" viewBox="0 0 200 200">
+                            <circle cx="100" cy="100" r="90" fill="none" stroke="#f0f0f0" stroke-width="20"></circle>
+                            <circle id="score-circle" cx="100" cy="100" r="90" fill="none" stroke="#4CAF50" stroke-width="20" stroke-dasharray="565.48" stroke-dashoffset="0" stroke-linecap="round" transform="rotate(-90 100 100)"></circle>
+                        </svg>
+                        <div class="score-text">
+                            <span id="score-percentage">85%</span>
+                            <small>Your Score</small>
+                        </div>
+                    </div>
+                    
+                    <div class="performance-message">
+                        <h3 id="performance-text">Excellent!</h3>
+                        <p id="performance-description">You have a strong understanding of this topic. Keep up the good work!</p>
+                    </div>
+                </div>
+                
+                <div class="results-stats">
+                    <div class="stat-card correct">
+                        <i class="fas fa-check-circle"></i>
+                        <h3 id="correct-count">8</h3>
+                        <p>Correct Answers</p>
+                    </div>
+                    <div class="stat-card wrong">
+                        <i class="fas fa-times-circle"></i>
+                        <h3 id="wrong-count">2</h3>
+                        <p>Wrong Answers</p>
+                    </div>
+                    <div class="stat-card total">
+                        <i class="fas fa-question-circle"></i>
+                        <h3 id="total-questions">10</h3>
+                        <p>Total Questions</p>
+                    </div>
+                    <div class="stat-card time">
+                        <i class="fas fa-clock"></i>
+                        <h3 id="time-taken">4:30</h3>
+                        <p>Time Taken</p>
+                    </div>
+                </div>
+                
+                <div class="results-breakdown">
+                    <h3>Detailed Breakdown</h3>
+                    <div class="breakdown-list" id="breakdown-list">
+                        <!-- Question breakdown will be added by JavaScript -->
+                    </div>
+                </div>
+                
+                <div class="results-actions">
+                    <a href="quiz.html" class="btn btn-primary">
+                        <i class="fas fa-redo"></i> Retry This Quiz
+                    </a>
+                    <a href="categories.html" class="btn btn-secondary">
+                        <i class="fas fa-list"></i> Choose Another Category
+                    </a>
+                    <a href="index.html" class="btn btn-outline">
+                        <i class="fas fa-home"></i> Back to Home
+                    </a>
+                </div>
+            </div>
+        </main>
+        
+        <footer class="footer">
+            <p>Quiz Master &copy; 2023 | Test your frontend knowledge</p>
+            <p class="footer-links">
+                <a href="index.html">Home</a> | 
+                <a href="categories.html">Categories</a> | 
+                <a href="instructions.html">Instructions</a>
+            </p>
+        </footer>
+    </div>
+    
+    <!-- Results data will be loaded from localStorage -->
+    <script>
+        // Check if there are results in localStorage
+        const quizResults = localStorage.getItem('quizResults');
+        if (!quizResults) {
+            // Redirect to home if no results
+            window.location.href = 'index.html';
+        }
+    </script>
+    
+    <script src="script.js"></script>
+</body>
+</html>

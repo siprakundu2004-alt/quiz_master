@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Master - Instructions</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1><i class="fas fa-brain"></i> Quiz Master</h1>
+            <p class="subtitle">Quiz instructions and rules</p>
+        </header>
+        
+        <main class="instructions-main">
+            <div class="instructions-header">
+                <h2>Quiz Instructions</h2>
+                <p>Read the following instructions carefully before starting the quiz</p>
+            </div>
+            
+            <div class="instructions-content">
+                <div class="instructions-card">
+                    <div class="instruction-step">
+                        <div class="step-number">1</div>
+                        <div class="step-content">
+                            <h3>Quiz Structure</h3>
+                            <p>Each quiz consists of 10 multiple-choice questions. You must select one answer for each question before proceeding.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="instruction-step">
+                        <div class="step-number">2</div>
+                        <div class="step-content">
+                            <h3>Time Limits</h3>
+                            <p>Each question has a time limit based on difficulty:
+                                <ul>
+                                    <li><strong>Easy:</strong> 45 seconds per question</li>
+                                    <li><strong>Medium:</strong> 30 seconds per question</li>
+                                    <li><strong>Hard:</strong> 20 seconds per question</li>
+                                </ul>
+                                If time expires, the question will be marked as unanswered and the quiz will proceed to the next question.
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <div class="instruction-step">
+                        <div class="step-number">3</div>
+                        <div class="step-content">
+                            <h3>Scoring System</h3>
+                            <p>
+                                <ul>
+                                    <li><strong>Correct Answer:</strong> 10 points</li>
+                                    <li><strong>Wrong Answer:</strong> 0 points</li>
+                                    <li><strong>Unanswered:</strong> 0 points</li>
+                                </ul>
+                                Your final score is calculated as: (Total Points / Maximum Points) × 100%
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <div class="instruction-step">
+                        <div class="step-number">4</div>
+                        <div class="step-content">
+                            <h3>Navigation</h3>
+                            <p>
+                                <ul>
+                                    <li>Use the <strong>Next</strong> button to proceed to the next question</li>
+                                    <li>Use the <strong>Previous</strong> button to return to earlier questions</li>
+                                    <li>You can navigate between questions using the question navigation dots</li>
+                                    <li>You can change your answer before submitting the quiz</li>
+                                </ul>
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <div class="instruction-step">
+                        <div class="step-number">5</div>
+                        <div class="step-content">
+                            <h3>Results</h3>
+                            <p>After completing all questions, you'll see your results including:
+                                <ul>
+                                    <li>Total number of correct and wrong answers</li>
+                                    <li>Your final score percentage</li>
+                                    <li>A performance evaluation (Excellent, Good, Needs Improvement)</li>
+                                    <li>Detailed breakdown for each question</li>
+                                </ul>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="tips-card">
+                    <h3><i class="fas fa-lightbulb"></i> Tips for Success</h3>
+                    <div class="tips-grid">
+                        <div class="tip">
+                            <i class="fas fa-clock"></i>
+                            <h4>Manage Your Time</h4>
+                            <p>Keep an eye on the timer. If you're unsure about a question, make your best guess before time runs out.</p>
+                        </div>
+                        <div class="tip">
+                            <i class="fas fa-book"></i>
+                            <h4>Review Questions</h4>
+                            <p>Read each question carefully. Some questions may have multiple correct-sounding answers.</p>
+                        </div>
+                        <div class="tip">
+                            <i class="fas fa-undo"></i>
+                            <h4>Use Navigation</h4>
+                            <p>You can return to previous questions if you want to review or change your answers.</p>
+                        </div>
+                        <div class="tip">
+                            <i class="fas fa-trophy"></i>
+                            <h4>Practice Regularly</h4>
+                            <p>The more quizzes you take, the better you'll become. Try different categories and difficulty levels.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="instructions-actions">
+                <a href="index.html" class="btn btn-outline">
+                    <i class="fas fa-home"></i> Back to Home
+                </a>
+                <a href="categories.html" class="btn btn-primary">
+                    <i class="fas fa-play-circle"></i> Start a Quiz
+                </a>
+            </div>
+        </main>
+        
+        <footer class="footer">
+            <p>Quiz Master &copy; 2023 | Test your frontend knowledge</p>
+            <p class="footer-links">
+                <a href="index.html">Home</a> | 
+                <a href="categories.html">Categories</a> | 
+                <a href="instructions.html">Instructions</a>
+            </p>
+        </footer>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>

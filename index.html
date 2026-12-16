@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Master - Test Your Frontend Knowledge</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1><i class="fas fa-brain"></i> Quiz Master</h1>
+            <p class="subtitle">Test your frontend development knowledge</p>
+        </header>
+        
+        <main class="landing-main">
+            <section class="hero">
+                <div class="hero-content">
+                    <h2>Are You a Frontend Expert?</h2>
+                    <p>Challenge yourself with quizzes on HTML, CSS, JavaScript, and React. Time-based questions, instant scoring, and detailed results await!</p>
+                    <a href="categories.html" class="btn btn-primary">Start Quiz <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="hero-image">
+                    <img src="https://cdn.pixabay.com/photo/2021/08/04/13/06/software-developer-6521720_1280.jpg" alt="Developer illustration">
+                </div>
+            </section>
+            
+            <section class="features">
+                <h2>How It Works</h2>
+                <div class="feature-grid">
+                    <div class="feature-card">
+                        <i class="fas fa-list-alt"></i>
+                        <h3>Choose Category</h3>
+                        <p>Select from HTML, CSS, JavaScript, or React quizzes</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-clock"></i>
+                        <h3>Timed Questions</h3>
+                        <p>Answer questions within the time limit to score higher</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-chart-bar"></i>
+                        <h3>Get Results</h3>
+                        <p>Review your score with detailed performance analysis</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-trophy"></i>
+                        <h3>Improve Skills</h3>
+                        <p>Learn from explanations and retake quizzes to improve</p>
+                    </div>
+                </div>
+            </section>
+            
+            <section class="categories">
+                <h2>Quiz Categories</h2>
+                <div class="category-grid">
+                    <div class="category-card">
+                        <div class="category-icon html">
+                            <i class="fab fa-html5"></i>
+                        </div>
+                        <h3>HTML</h3>
+                        <p>Test your knowledge of HTML5, semantic elements, forms, and accessibility.</p>
+                        <a href="categories.html?category=html" class="btn btn-outline">Select HTML</a>
+                    </div>
+                    <div class="category-card">
+                        <div class="category-icon css">
+                            <i class="fab fa-css3-alt"></i>
+                        </div>
+                        <h3>CSS</h3>
+                        <p>Challenge your CSS skills including Flexbox, Grid, animations, and responsive design.</p>
+                        <a href="categories.html?category=css" class="btn btn-outline">Select CSS</a>
+                    </div>
+                    <div class="category-card">
+                        <div class="category-icon js">
+                            <i class="fab fa-js-square"></i>
+                        </div>
+                        <h3>JavaScript</h3>
+                        <p>Master JavaScript fundamentals, ES6+ features, DOM manipulation, and async programming.</p>
+                        <a href="categories.html?category=js" class="btn btn-outline">Select JavaScript</a>
+                    </div>
+                    <div class="category-card">
+                        <div class="category-icon react">
+                            <i class="fab fa-react"></i>
+                        </div>
+                        <h3>React</h3>
+                        <p>Test your React knowledge including components, hooks, state management, and effects.</p>
+                        <a href="categories.html?category=react" class="btn btn-outline">Select React</a>
+                    </div>
+                </div>
+            </section>
+            
+            <div class="action-buttons">
+                <a href="instructions.html" class="btn btn-secondary">
+                    <i class="fas fa-info-circle"></i> View Instructions
+                </a>
+                <a href="categories.html" class="btn btn-primary">
+                    <i class="fas fa-play-circle"></i> Start Quiz Now
+                </a>
+            </div>
+        </main>
+        
+        <footer class="footer">
+            <p>Quiz Master &copy; 2023 | Test your frontend knowledge</p>
+            <p class="footer-links">
+                <a href="index.html">Home</a> | 
+                <a href="categories.html">Categories</a> | 
+                <a href="instructions.html">Instructions</a>
+            </p>
+        </footer>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
