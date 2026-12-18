@@ -139,7 +139,7 @@ The application is designed to provide a smooth experience across different scre
 
 **Sipra Kundu**
 
-BCA Graduate | MCA Student | Aspiring Software Developer
+BCA Graduate | MCA Student | Aspiring Software 
 
 ## 📄 License
 
